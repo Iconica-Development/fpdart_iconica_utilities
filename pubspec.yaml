@@ -10,6 +10,7 @@ environment:
 
 dependencies:
   fpdart: "^1.2.0"
+  riverpod: any
 
 dev_dependencies:
   test: ">=1.15.0 <2.0.0"
